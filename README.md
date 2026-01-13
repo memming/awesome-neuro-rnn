@@ -3,7 +3,7 @@
 A curated list of resources at the fascinating intersection of **Recurrent Neural Networks (RNNs)** and **Neuroscience**.
 This list focuses on RNNs not just as engineering tools, but as models for biological computation, dynamical systems, and cognitive processes.
 
-This list is currently maintained by I. Memming Park. 
+This list is currently maintained by I. Memming Park. Feel free to contribute by sending a pull request.
 
 ## Datasets and Benchmarks
 
@@ -60,5 +60,4 @@ This list is currently maintained by I. Memming Park.
 ---
 ## License
 
-This document (`awesome_neuro_RNN.md`) is released into the public domain under [CC0 1.0 Universal (CC0 1.0) Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
-Feel free to contribute by sending a pull request.
+This document is released into the public domain under [CC0 1.0 Universal (CC0 1.0) Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
