@@ -36,22 +36,22 @@ This list is currently maintained by I. Memming Park. Feel free to contribute by
 ### Neuroscience Perspective
 *   **MIT CBMM** Robert Guangyu Yang's tutorial: [Recurrent neural networks for cognitive neuroscience](https://www.youtube.com/watch?v=k5bQnPtX3wY)
 *   **COSYNE 2021 Tutorial: Recurrent Neural Networks**
-    *   **Kanaka Rajan**: [Part 1: Foundations](https://www.youtube.com/watch?v=s3b-g1_Y_1k), [Part 2: Applications](https://www.youtube.com/watch?v=s3b-J2g9F0Q), [Course Resources](https://www.rajanlab.com/resources)
+    *   Kanaka Rajan: [Part 1: Foundations](https://www.youtube.com/watch?v=s3b-g1_Y_1k), [Part 2: Applications](https://www.youtube.com/watch?v=s3b-J2g9F0Q), [Course Resources](https://www.rajanlab.com/resources)
 *   **Neuromatch Academy (Computational Neuroscience)**
     *   [Nicolas Brunel (2020)](https://www.youtube.com/watch?v=pheMShOHoIk)
-    *   **Julijana Gjorgjieva (2020)**: [Tutorial 1](https://www.youtube.com/watch?v=p848349hPyw), [Tutorial 2](https://www.youtube.com/watch?v=Ox3ELd1UFyo)
-*   [Jonathan Kao (Caltech, 2022)](https://www.youtube.com/watch?v=8SExjR1ixas)
+    *   Julijana Gjorgjieva (2020): [Tutorial 1](https://www.youtube.com/watch?v=p848349hPyw), [Tutorial 2](https://www.youtube.com/watch?v=Ox3ELd1UFyo)
+*   [Jonathan Kao (2022)](https://www.youtube.com/watch?v=8SExjR1ixas)
 
 ### Machine Learning Perspectives
 *   **MIT 6.S191**: [Ava Amini on Recurrent Neural Networks (2025)](https://www.youtube.com/watch?v=GvezxUdLrEk)
 *   [Stanford CS231n 2017](https://www.youtube.com/watch?v=6niqTuYFZLQ)
-*   **Yoshua Bengio**:
+*   Yoshua Bengio:
     *   [Deep Learning Summer School (2016)](https://videolectures.net/videos/deeplearning2016_bengio_neural_networks)
     *   [Deep Learning for RL Summer School (2019)](https://www.youtube.com/watch?v=OgGbCGneuik)
-*   **Andrej Karpathy**:
+*   Andrej Karpathy:
     *   [The Unreasonable Effectiveness of RNNs (Blog)](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
     *   [Lecture on RNNs (2016)](https://www.youtube.com/watch?v=yCC09vCHzF8)
-*   **Alex Graves**: [Lecture at Oxford (2015)](https://www.youtube.com/watch?v=-yX1SYeDHbg)
+*   Alex Graves: [Lecture at Oxford (2015)](https://www.youtube.com/watch?v=-yX1SYeDHbg)
 *   [Lex Fridman (MIT, 2017)](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
 *   **CMU RNN Lectures**:
     *   [Bhiksha Raj (2019)](https://www.youtube.com/watch?v=YYNNTrSROa4)
